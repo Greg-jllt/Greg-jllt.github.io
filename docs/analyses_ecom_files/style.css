@@ -1,0 +1,40 @@
+/* body {
+    background-color: #E1DDC7;
+}
+
+table {
+    background-color: #E1DDC7 !important;
+} */
+
+#title-block-header {
+  position: relative;
+}
+
+
+div.quarto-title-banner.page-columns.page-full{
+  background-color: #5D7052;
+}
+
+#custom-image-container {
+  position: absolute;
+  top: 1em;
+  right: 2em;
+  z-index: 10;
+}
+
+#custom-image {
+  width: 120px;
+  height: auto;
+}
+
+
+#vg-tooltip-element {
+    background-color: white;
+}
+
+.bottom-center {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-end !important;
+  height: 100%;
+}
